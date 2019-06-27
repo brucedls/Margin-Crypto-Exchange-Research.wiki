@@ -22,3 +22,58 @@
 22. UPDATE_PROFILE_MANAGER_STATUS	
 23. MAKE_OPEN_TRADE	
 24. MAKE_CLOSE_TRADE	
+
+http://178.238.234.59:17002/MT4ManagerAPI/ INITIAL_ADD_MANAGER
+{
+    "ManagerID": 1007628,
+    "CreatedBy": 0,
+    "Manager_Index": 0,
+    "oStatus": 1,
+    "Password": "iex1001",
+    "ServerConfig": "104.238.185.38:443",
+    "ServerCODE": "DEMO",
+    "oDemo": 0
+}
+http://178.238.234.59:17002/MT4ManagerAPI/ADD_USER_TRADE_ACCOUNT
+{
+	"personalInfo":
+	{
+		"First":"Bruce",
+		"Last":"Liu",
+		"ProfilePic":"abc.jpg",
+		"Comment":"ac"
+	}
+	"contactInfo":
+	{
+		"Email":"bruce_dl@yahoo.com",
+		"Phone":"1234",
+		"Website_URL":"www.168.com",
+		"Email_Verify":0,
+		"Phone_Verify":0
+	}
+	"addrInfo":
+	{
+		"Address1":"Hubei",
+		"Address2":"Hubei",
+		"City":"ShangHai",
+		"State":"Hubei",
+		"Country":"China",
+		"ZipCode":"200000"
+	}
+	"Group":"IXE_ilexex01",
+	"Leverage":10,
+	"Agent_Code":0,
+	"ManagerIndex":108
+},
+http://178.238.234.59:17002/MT4ManagerAPI/MAKE_DEPOIST_BALANCE?Account=9142888&Amount=100&Comment="hiii"&ManagerIndex=108
+{
+    "ADM_MSG": null,
+    "Balance": 0,
+    "Credit": 0,
+    "ERR_MSG": "Not enough rights",
+    "Equity": 0,
+    "FreeMargin": 0,
+    "MT4Accont": 1,
+    "Margin": 0,
+    "Ticket": 0
+}
